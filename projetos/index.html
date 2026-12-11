@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projetos 3D · GD Diesel</title>
+<style>
+:root{--ink:#102239;--teal:#087e77;--teal2:#00a895;--lightTeal:#e9f7f4;--muted:#708397;--line:#e1e8ef;--bg:#f3f6fa;--panel:#fff;--shadow:0 8px 27px rgba(19,44,73,.06)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,'Segoe UI',Arial,sans-serif;font-size:13px}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid #56c6b290;outline-offset:2px}
+.header{background:linear-gradient(110deg,#0d2238 0%,#173b51 68%,#12534c 100%);color:#fff;box-shadow:0 5px 23px #0e2f4623}
+.header-inner{max-width:1530px;margin:auto;padding:19px 31px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.branding{display:flex;align-items:center;gap:13px}
+.logo{height:47px;width:47px;border-radius:13px;background:#e8fff8;color:#147a6c;font-weight:900;font-size:21px;display:grid;place-items:center;letter-spacing:-1.3px}
+.brand-title{font-size:20px;letter-spacing:-.8px;font-weight:900}
+.brand-sub{font-size:11px;color:#aac4d4;margin-top:2px}
+.nav{display:flex;gap:6px;flex-wrap:wrap}
+.nav a{padding:8px 12px;border-radius:9px;color:#d5e6ef;font-weight:700;font-size:12px}
+.nav a:hover,.nav a[aria-current]{background:#ffffff1a;color:#fff}
+main{max-width:1530px;margin:auto;padding:27px 31px 50px}
+.eyebrow{color:var(--teal);font-size:11px;font-weight:800;letter-spacing:1.25px;text-transform:uppercase;margin:0 0 8px}
+h1{font-size:29px;font-weight:820;letter-spacing:-.9px;line-height:1.16;margin:0 0 9px}
+.intro p{color:#5f7488;font-size:13.5px;line-height:1.65;margin:0;max-width:760px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 18px}
+.chip{border:1px solid #d6e1ea;background:#fff;color:#3c5870;border-radius:99px;padding:7px 14px;font-weight:750;font-size:12px}
+.chip[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.thumb{aspect-ratio:3/2;background:#dfe2e3 center/cover no-repeat;position:relative;border:0;padding:0;width:100%;display:block}
+.thumb .play{position:absolute;left:14px;bottom:14px;background:#0d2238e6;color:#fff;border-radius:9px;padding:8px 12px;font-weight:800;font-size:12px}
+.thumb.soon{display:grid;place-items:center;background:linear-gradient(135deg,#e6eef4,#f5f9fb);color:#7d93a6;font-size:40px;cursor:default}
+.card-body{padding:16px 17px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tag{align-self:flex-start;font-size:10px;font-weight:850;letter-spacing:.6px;text-transform:uppercase;color:#007568;background:var(--lightTeal);border-radius:99px;padding:3px 9px}
+.card h2{font-size:16px;margin:0;letter-spacing:-.2px}
+.card p{margin:0;color:#61768a;line-height:1.55;font-size:12.5px}
+.feats{display:flex;gap:6px;flex-wrap:wrap;margin-top:2px}
+.feats span{font-size:10.5px;background:#eef3f7;color:#46627a;border-radius:7px;padding:3px 8px;font-weight:700}
+.actions{margin-top:auto;padding-top:8px;display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid #d6e1ea;background:#fff;color:#21405a;border-radius:9px;padding:8px 13px;font-weight:800;font-size:12px}
+.btn-primary{background:var(--teal);border-color:var(--teal);color:#fff}
+.soon-note{font-size:11px;color:#8396a8;font-weight:700}
+.viewer{position:fixed;inset:0;background:#08131ee6;display:flex;flex-direction:column;z-index:20}
+.viewer[hidden]{display:none}
+.viewer-bar{background:#08131e;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px;color:#fff}
+.viewer-bar b{font-size:14px}
+.viewer-bar .btn{background:#ffffff14;border-color:#ffffff33;color:#fff}
+.viewer iframe{flex:1;border:0;width:100%;background:#dfe2e3}
+footer{max-width:1530px;margin:auto;padding:0 31px 30px;color:#8396a8;font-size:11px}
+@media (max-width:640px){main,.header-inner{padding-left:16px;padding-right:16px}h1{font-size:24px}}
+</style>
+</head>
+<body>
+<header class="header"><div class="header-inner">
+  <div class="branding"><div class="logo">GD</div><div><div class="brand-title">GD DIESEL <span style="color:#75cfba;font-weight:500">/ PROJETOS 3D</span></div><div class="brand-sub">Portfólio · Modelagem e visualização 3D</div></div></div>
+  <nav class="nav"><a href="../">Painel de custos</a><a href="./" aria-current="page">Projetos</a></nav>
+</div></header>
+
+<main>
+  <section class="intro">
+    <p class="eyebrow">Portfólio</p>
+    <h1>Projetos em 3D</h1>
+    <p>Modelos 3D interativos que desenvolvemos para sistemas, treinamento e apresentação: equipamentos completos com peças e subsistemas navegáveis, maquetes digitais e escritórios virtuais. Abra um projeto para girar, aproximar e explorar o modelo no navegador.</p>
+  </section>
+
+  <div class="filters" role="group" aria-label="Filtrar por categoria" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer>Os modelos rodam direto no navegador, sem instalar nada. Para melhor experiência, use um computador ou tablet.</footer>
+
+<div class="viewer" id="viewer" hidden role="dialog" aria-modal="true" aria-labelledby="viewerTitle">
+  <div class="viewer-bar"><b id="viewerTitle"></b><div style="display:flex;gap:8px"><a class="btn" id="viewerFull" target="_blank" rel="noopener">Abrir em tela cheia ↗</a><button class="btn" id="viewerClose" type="button">Fechar (Esc)</button></div></div>
+  <iframe id="viewerFrame" title="Visualizador 3D" allow="fullscreen"></iframe>
+</div>
+
+<script>
+/*
+  PARA ADICIONAR UM PROJETO:
+  1. Coloque o arquivo HTML do modelo em projetos/modelos/ (ex.: escritorio.html)
+  2. Coloque uma imagem de capa em projetos/img/ (ex.: escritorio.jpg, proporção 3:2)
+  3. Acrescente um item na lista PROJETOS abaixo.
+  Categorias aceitas: "equipamentos", "maquetes", "escritorios".
+  Um item sem "arquivo" aparece como "Em breve".
+*/
+const CATEGORIAS = {
+  equipamentos: 'Equipamentos 3D',
+  maquetes: 'Maquetes',
+  escritorios: 'Escritórios virtuais'
+};
+
+const PROJETOS = [
+  {
+    titulo: 'Minicarregadeira · modelo desmontável',
+    categoria: 'equipamentos',
+    descricao: 'Minicarregadeira com medidas do folheto Cat 226B Series 3. Braços, concha, motor e transmissão animados; vistas em raio-X, hidráulico, válvula e cabine; peças explodidas e clicáveis com nome e subsistema.',
+    destaques: ['Peças clicáveis', 'Raio-X', 'Vista explodida', 'Ficha técnica'],
+    arquivo: 'modelos/minicarregadeira.html',
+    capa: 'img/minicarregadeira.jpg'
+  },
+  {
+    titulo: 'Maquetes de obras e instalações',
+    categoria: 'maquetes',
+    descricao: 'Maquetes digitais de pátios, oficinas e frentes de obra, para planejar layout, apresentar a clientes e acompanhar a execução.',
+    destaques: ['Layout', 'Apresentação']
+  },
+  {
+    titulo: 'Escritório virtual',
+    categoria: 'escritorios',
+    descricao: 'Ambientes de escritório em 3D para navegar pelo navegador: recepção, salas e estações de trabalho, prontos para tour virtual.',
+    destaques: ['Tour virtual', 'Navegação livre']
+  }
+];
+
+const grid = document.getElementById('grid');
+const filters = document.getElementById('filters');
+const viewer = document.getElementById('viewer');
+const frame = document.getElementById('viewerFrame');
+let filtro = '';
+let ultimoFoco = null;
+
+function el(tag, attrs, ...filhos) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (k === 'class') n.className = v; else if (k === 'text') n.textContent = v; else n.setAttribute(k, v);
+  }
+  for (const f of filhos) if (f) n.append(f);
+  return n;
+}
+
+function renderFiltros() {
+  filters.replaceChildren();
+  for (const [chave, nome] of [['', 'Todos'], ...Object.entries(CATEGORIAS)]) {
+    const b = el('button', { class: 'chip', type: 'button', 'aria-pressed': String(filtro === chave), text: nome });
+    b.onclick = () => { filtro = chave; renderFiltros(); renderGrid(); };
+    filters.append(b);
+  }
+}
+
+function renderGrid() {
+  grid.replaceChildren();
+  for (const p of PROJETOS.filter(p => !filtro || p.categoria === filtro)) {
+    const pronto = Boolean(p.arquivo);
+    let thumb;
+    if (pronto) {
+      thumb = el('button', { class: 'thumb', type: 'button', 'aria-label': 'Abrir ' + p.titulo }, el('span', { class: 'play', text: '▶ Explorar em 3D' }));
+      if (p.capa) thumb.style.backgroundImage = 'url("' + encodeURI(p.capa) + '")';
+      thumb.onclick = () => abrir(p);
+    } else {
+      thumb = el('div', { class: 'thumb soon', 'aria-hidden': 'true', text: '◫' });
+    }
+    const feats = el('div', { class: 'feats' }, ...(p.destaques || []).map(d => el('span', { text: d })));
+    const acoes = el('div', { class: 'actions' });
+    if (pronto) {
+      const ver = el('button', { class: 'btn btn-primary', type: 'button', text: 'Ver modelo 3D' });
+      ver.onclick = () => abrir(p);
+      acoes.append(ver, el('a', { class: 'btn', href: p.arquivo, target: '_blank', rel: 'noopener', text: 'Tela cheia ↗' }));
+    } else {
+      acoes.append(el('span', { class: 'soon-note', text: 'Em breve · sob consulta' }));
+    }
+    grid.append(el('article', { class: 'card' }, thumb,
+      el('div', { class: 'card-body' },
+        el('span', { class: 'tag', text: CATEGORIAS[p.categoria] || p.categoria }),
+        el('h2', { text: p.titulo }),
+        el('p', { text: p.descricao }),
+        feats, acoes)));
+  }
+}
+
+function abrir(p) {
+  ultimoFoco = document.activeElement;
+  document.getElementById('viewerTitle').textContent = p.titulo;
+  document.getElementById('viewerFull').href = p.arquivo;
+  frame.src = p.arquivo;
+  viewer.hidden = false;
+  document.body.style.overflow = 'hidden';
+  document.getElementById('viewerClose').focus();
+}
+
+function fechar() {
+  viewer.hidden = true;
+  frame.src = 'about:blank';
+  document.body.style.overflow = '';
+  if (ultimoFoco) ultimoFoco.focus();
+}
+
+document.getElementById('viewerClose').onclick = fechar;
+addEventListener('keydown', e => { if (e.key === 'Escape' && !viewer.hidden) fechar(); });
+
+renderFiltros();
+renderGrid();
+</script>
+</body>
+</html>
